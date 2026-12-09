@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Wei Lu's GitHub Stats, Rank: A+</title>
-        <desc id="descId">Total Stars Earned: 119, Total Commits  (last year) : 1976, Total PRs: 421, Total Issues: 290, Contributed to (last year): 52</desc>
+        <desc id="descId">Total Stars Earned: 119, Total Commits  (last year) : 1977, Total PRs: 421, Total Issues: 290, Contributed to (last year): 52</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 25.85128302594636;
+        stroke-dashoffset: 25.850798818955838;
       }
     }
   
